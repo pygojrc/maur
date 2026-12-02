@@ -5,11 +5,11 @@
 # UpdateAsset: codex-desktop-{version}-{pkgrel}-{arch}.pkg.zst
 # UpdateSource: https://github.com/{repo}/releases/download/{tag}/{asset}
 pkgname=codex-desktop
-pkgver=26.1120.50957
+pkgver=26.1123.92249
 pkgrel=1
 pkgdesc='ChatGPT desktop application for Manjaro KDE'
 arch=('x86_64')
-url='https://github.com/pygojrc/codex-desktop-linux/releases/tag/manjaro-kde-26.1120.50957'
+url='https://github.com/pygojrc/codex-desktop-linux/releases/tag/manjaro-kde-26.1123.92249'
 license=('custom:upstream')
 
 depends=(
@@ -57,8 +57,8 @@ conflicts=('chatgpt')
 options=(!debug !strip)
 
 _release_file="${pkgname}-${pkgver}-${pkgrel}-${arch}.pkg.zst"
-source=("https://github.com/pygojrc/codex-desktop-linux/releases/download/manjaro-kde-26.1120.50957/codex-desktop-26.1120.50957-1-x86_64.pkg.zst")
-sha256sums=('56becdee009e1b3c883513b7f89ce34e18bf606a19b6571999ce1732cd9ca47c')
+source=("https://github.com/pygojrc/codex-desktop-linux/releases/download/manjaro-kde-26.1123.92249/codex-desktop-26.1123.92249-1-x86_64.pkg.zst")
+sha256sums=('49dd2923e520cc146137d6e68c4e06a901415a0caeb00731ca6681b45ab282d3')
 
 package() {
   # 只解包上游已签名/校验的 Manjaro 包内容，排除 pacman 元数据文件。
