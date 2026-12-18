@@ -1,8 +1,8 @@
 pkgbase = codex-desktop
 	pkgdesc = ChatGPT desktop application for Manjaro KDE
-	pkgver = 26.1215.22330
+	pkgver = 26.1215.40051
 	pkgrel = 1
-	url = https://github.com/pygojrc/codex-desktop-linux/releases/tag/manjaro-kde-26.1215.22330
+	url = https://github.com/pygojrc/codex-desktop-linux/releases/tag/manjaro-kde-26.1215.40051
 	arch = x86_64
 	license = custom:upstream
 	depends = alsa-lib
@@ -43,7 +43,7 @@ pkgbase = codex-desktop
 	conflicts = chatgpt
 	options = !debug
 	options = !strip
-	source = https://github.com/pygojrc/codex-desktop-linux/releases/download/manjaro-kde-26.1215.22330/codex-desktop-26.1215.22330-1-x86_64.pkg.zst
-	sha256sums = 7ccd72bc9563911882a06d17302082f35faa722b4feb08bd8137bfe5f06a1ea6
+	source = https://github.com/pygojrc/codex-desktop-linux/releases/download/manjaro-kde-26.1215.40051/codex-desktop-26.1215.40051-1-x86_64.pkg.zst
+	sha256sums = d77763e479ca36df5f8b9e0751225f8208be36dd949b1ff9abfb4e7789416ff8
 
 pkgname = codex-desktop
